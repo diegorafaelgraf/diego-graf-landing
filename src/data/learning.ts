@@ -256,8 +256,8 @@ const learning: LearningItem[] = [
       {
         id: 'level2',
         title: 'Open English Level 2',
-        status: 'in-progress',
-        progress: 97,
+        status: 'completed',
+        progress: 100,
         certificate: '/certificates/OpenEnglish_Level2.pdf',
       },
       {
