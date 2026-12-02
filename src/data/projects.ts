@@ -31,7 +31,7 @@ export const baseProjects = [
   }, 
   {
     id: 'personalFinanceApp',
-    progress: 5,
+    progress: 50,
     technologies: ['React', 'Typescript', 'TailwindCSS', 'Vite', 'Node.js', 'Nest.js', 'MongoDB', 'Mongoose', 'Electron'],
     github: 'https://github.com/diegorafaelgraf/finanzas-personales',
     demo: '',
