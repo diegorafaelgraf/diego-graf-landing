@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.0](https://github.com/diegorafaelgraf/diego-graf-landing/compare/diego-portfolio-v1.3.0...diego-portfolio-v1.4.0) (2026-12-02)
+
+
+### Features
+
+* :sparkles: add certificate and update projects progress ([6698861](https://github.com/diegorafaelgraf/diego-graf-landing/commit/669886192d32c5925c46125714ca0a6cc5267972))
+* :sparkles: update progress ([37a0585](https://github.com/diegorafaelgraf/diego-graf-landing/commit/37a0585b757732a4ba8799f022927ddfd2d79837))
+
 ## [1.3.0](https://github.com/diegorafaelgraf/diego-graf-landing/compare/diego-portfolio-v1.2.2...diego-portfolio-v1.3.0) (2026-11-20)
 
 
