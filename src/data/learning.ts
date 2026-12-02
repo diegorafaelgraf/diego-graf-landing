@@ -243,7 +243,7 @@ const learning: LearningItem[] = [
     title: 'Open English',
     provider: 'Open English',
     progress: 20,
-    completedCourses: 1,
+    completedCourses: 2,
     totalCourses: 10,
     courses: [
       {
@@ -256,8 +256,9 @@ const learning: LearningItem[] = [
       {
         id: 'level2',
         title: 'Open English Level 2',
-        status: 'in-progress',
-        progress: 97        
+        status: 'completed',
+        progress: 100,
+        certificate: '/certificates/OpenEnglish_Level2.pdf',
       },
       {
         id: 'level3',
