@@ -225,8 +225,8 @@
         "status": "Planificación"
       },
       "laPatadaLandingPage": {
-        "title": "La Patada Landing Page",
-        "description": "Página web para la banda de rock La Patada.",
+        "title": "\"La Patada\" Landing Page",
+        "description": "Página web para la banda de rock \"La Patada\".",
         "status": "Planificación"
       }
     }
@@ -352,38 +352,38 @@
       "ciberSecuritySecurityOfAI": {
         "description": "En este curso, profundizaré mis conocimientos sobre seguridad de la inteligencia artificial (AI Security), explorando los riesgos, las amenazas emergentes y las estrategias de defensa necesarias para proteger sistemas inteligentes. A través de los contenidos desarrollados por la Cyber Skills Academy de Macquarie University, aprenderé a identificar vulnerabilidades y comprender los desafíos de seguridad asociados con la integración de la inteligencia artificial en aplicaciones e infraestructuras críticas.\n\nEstudiaré la arquitectura de los sistemas de IA y sus principales riesgos de seguridad, incluyendo las entradas adversarias, el envenenamiento de modelos y las fugas de datos. También aprenderé a evaluar y mitigar riesgos ciberfísicos impulsados por IA en entornos de Tecnología Operativa (OT) y Sistemas de Control Industrial (ICS).\n\nAdemás, exploraré las amenazas relacionadas con los deepfakes, la desinformación, las violaciones de la privacidad y el uso poco ético de la inteligencia artificial. Aprenderé a aplicar estrategias de pruebas de seguridad y controles técnicos, incluyendo el cifrado, los ejercicios de equipos rojos, azules y morados (red, blue and purple teaming), y las evaluaciones de robustez de los modelos.\n\nTambién profundizaré en los principios de IA responsable, considerando aspectos como la imparcialidad, la transparencia, el cumplimiento normativo y la confianza. Finalmente, estudiaré los riesgos emergentes asociados con la Inteligencia Artificial General (AGI) y las estrategias proactivas para anticipar y mitigar posibles amenazas.\n\nEsta formación me permitirá fortalecer mis competencias en ciberseguridad aplicada a la inteligencia artificial, integrando conocimientos técnicos, conciencia ética y pensamiento estratégico para contribuir al desarrollo y despliegue de sistemas de IA más seguros y confiables."
       },
-      "level1":{
-        "description":"Completé el primer nivel de inglés, donde adquirí mis primeros conocimientos del idioma y comencé a familiarizarme con sus fundamentos, sentando las bases para continuar desarrollando mis habilidades de comunicación."
-      },      
-      "level2":{
-        "description":"Actualmente estoy cursando el segundo nivel de inglés, donde estoy aprendiendo a presentarme, construir oraciones básicas y comunicar información personal de manera sencilla."
+      "level1": {
+        "description": "Completé el primer nivel de inglés, donde adquirí mis primeros conocimientos del idioma y comencé a familiarizarme con sus fundamentos, sentando las bases para continuar desarrollando mis habilidades de comunicación."
       },
-      "level3":{
-        "description":"En este nivel desarrollaré mi capacidad para mantener conversaciones básicas en inglés sobre temas conocidos, ampliando mi vocabulario y mejorando mi comprensión."
+      "level2": {
+        "description": "Actualmente estoy cursando el segundo nivel de inglés, donde estoy aprendiendo a presentarme, construir oraciones básicas y comunicar información personal de manera sencilla."
       },
-      "level4":{
-        "description":"Aprenderé a hablar sobre acontecimientos pasados, situaciones presentes y planes futuros, fortaleciendo mi manejo de los tiempos verbales y mi capacidad para comunicar experiencias."
+      "level3": {
+        "description": "En este nivel desarrollaré mi capacidad para mantener conversaciones básicas en inglés sobre temas conocidos, ampliando mi vocabulario y mejorando mi comprensión."
       },
-      "level5":{
-        "description":"Desarrollaré mi capacidad para expresar sentimientos, compartir opiniones y preguntar a otras personas sobre sus puntos de vista, mejorando mi fluidez en conversaciones cotidianas."
+      "level4": {
+        "description": "Aprenderé a hablar sobre acontecimientos pasados, situaciones presentes y planes futuros, fortaleciendo mi manejo de los tiempos verbales y mi capacidad para comunicar experiencias."
       },
-      "level6":{
-        "description":"Aprenderé a desenvolverme en la mayoría de las situaciones cotidianas con hablantes de inglés, fortaleciendo mi comprensión auditiva y mi capacidad para comunicarme con mayor autonomía."
+      "level5": {
+        "description": "Desarrollaré mi capacidad para expresar sentimientos, compartir opiniones y preguntar a otras personas sobre sus puntos de vista, mejorando mi fluidez en conversaciones cotidianas."
       },
-      "level7":{
-        "description":"Trabajaré en expresar mis ideas y puntos de vista con claridad, participar en conversaciones con mayor naturalidad e interactuar con confianza con hablantes de inglés."
+      "level6": {
+        "description": "Aprenderé a desenvolverme en la mayoría de las situaciones cotidianas con hablantes de inglés, fortaleciendo mi comprensión auditiva y mi capacidad para comunicarme con mayor autonomía."
       },
-      "level8":{
-        "description":"Profundizaré mi dominio del inglés para expresar ideas abstractas y mantener conversaciones sobre una amplia variedad de temas, adaptándome a diferentes contextos de comunicación."
+      "level7": {
+        "description": "Trabajaré en expresar mis ideas y puntos de vista con claridad, participar en conversaciones con mayor naturalidad e interactuar con confianza con hablantes de inglés."
       },
-      "level9":{
-        "description":"Desarrollaré la capacidad de elaborar ideas complejas, debatir situaciones reales e hipotéticas y participar con seguridad en discusiones extensas, fortaleciendo mis habilidades de argumentación en inglés."
+      "level8": {
+        "description": "Profundizaré mi dominio del inglés para expresar ideas abstractas y mantener conversaciones sobre una amplia variedad de temas, adaptándome a diferentes contextos de comunicación."
       },
-      "level10":{
-        "description":"Perfeccionaré mi capacidad para presentar, defender y refinar ideas de manera eficaz, adaptando mi lenguaje, tono y estilo a diferentes audiencias y objetivos profesionales."
-      }      
+      "level9": {
+        "description": "Desarrollaré la capacidad de elaborar ideas complejas, debatir situaciones reales e hipotéticas y participar con seguridad en discusiones extensas, fortaleciendo mis habilidades de argumentación en inglés."
+      },
+      "level10": {
+        "description": "Perfeccionaré mi capacidad para presentar, defender y refinar ideas de manera eficaz, adaptando mi lenguaje, tono y estilo a diferentes audiencias y objetivos profesionales."
+      }
     },
-    "items": {      
+    "items": {
       "googleDataAnalytics": {
         "title": "Google Data Analytics",
         "description": "Actualmente estoy realizando el Google Data Analytics Professional Certificate, un programa enfocado en desarrollar habilidades para transformar datos en información útil para la toma de decisiones. \n\nA lo largo de esta formación estoy profundizando en las distintas etapas del proceso de análisis de datos: desde la recopilación, limpieza y organización de la información hasta su análisis, visualización e interpretación. Estoy incorporando conocimientos y herramientas como SQL, hojas de cálculo, Python y Tableau, con el objetivo de fortalecer mi capacidad para identificar patrones, detectar oportunidades y extraer conclusiones relevantes a partir de los datos. También estoy aprendiendo a abordar problemas de manera estructurada, formular preguntas de negocio, evaluar la calidad de la información y comunicar los resultados de forma clara mediante reportes y visualizaciones. \n\nEl programa incluye ejercicios prácticos y un caso de estudio que me permitirán aplicar estos conocimientos a situaciones similares a las que se presentan en entornos profesionales. Mi objetivo es integrar estas habilidades con mi experiencia previa como analista de datos y desarrollador de software, ampliando mi capacidad para conectar la información técnica con las necesidades del negocio y contribuir a una toma de decisiones más informada, basada en evidencia y orientada a resultados."

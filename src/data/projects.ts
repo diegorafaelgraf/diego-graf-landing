@@ -8,13 +8,13 @@ export const baseProjects = [
     github: 'https://github.com/diegorafaelgraf/study-tracker',
     demo: '',
   },
-  {
-    id: 'carMaintenance',
-    progress: 10,
-    technologies: ['React Native', 'Expo'],
-    github: '',
-    demo: '',
-  },
+  // {
+  //   id: 'carMaintenance',
+  //   progress: 10,
+  //   technologies: ['React Native', 'Expo'],
+  //   github: '',
+  //   demo: '',
+  // },
   {
     id: 'pfComparer',
     progress: 35,
