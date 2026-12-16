@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.0](https://github.com/diegorafaelgraf/diego-graf-landing/compare/diego-portfolio-v1.4.0...diego-portfolio-v1.5.0) (2026-12-16)
+
+
+### Features
+
+* :sparkles: Hide project in the Building section and minor changes in descriptions ([4f57498](https://github.com/diegorafaelgraf/diego-graf-landing/commit/4f574985b74176dec2d4a1739b0792396a272aee))
+
 ## [1.4.0](https://github.com/diegorafaelgraf/diego-graf-landing/compare/diego-portfolio-v1.3.0...diego-portfolio-v1.4.0) (2026-12-02)
 
 
